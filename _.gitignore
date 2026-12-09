@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+venv/
+.env
+
+# Private data - never upload these
+student_db/
+attendance_log.csv
+photo.jpg
+*.pkl
+
+# OS files
+.DS_Store
+Thumbs.db
